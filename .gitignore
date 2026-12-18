@@ -1,0 +1,27 @@
+# Build artifacts
+/build/
+/build-*/
+/out/
+CMakePresets.json
+CMakeUserPresets.json
+compile_commands.json
+
+# IDE / editors
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+
+# Optional downloaded font corpus
+/tests/fonts/corpus/
+/data/ucd/18.0.0/ucd/
+/data/ucd/18.0.0/emoji/
+
+# OS / temporary
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

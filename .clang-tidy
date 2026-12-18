@@ -1,0 +1,24 @@
+---
+Checks: >
+  -*,
+  bugprone-*,
+  cert-*,
+  clang-analyzer-*,
+  clang-diagnostic-*,
+  performance-*,
+  portability-*,
+  readability-avoid-const-params-in-decls,
+  readability-duplicate-include,
+  readability-misleading-indentation,
+  readability-redundant-declaration,
+  -bugprone-easily-swappable-parameters,
+  -clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling
+
+WarningsAsErrors: '*'
+
+CheckOptions:
+  readability-function-cognitive-complexity.Threshold: 25
+  bugprone-too-small-loop-variable.MagnitudeThreshold: 32
+
+HeaderFilterRegex: '^(src|include)/.*'
+---
